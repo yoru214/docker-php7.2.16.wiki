@@ -15,4 +15,4 @@ Configure
 
   - [Enable Slave](https://github.com/yoru214/docker-php7.2.16/wiki/Enable-Slave "EnableSlave")
 
-- [How to use Composer](https://github.com/yoru214/docker-php7.2.16/wiki/MySQL "How to use Composer")
+- [How to use Composer](https://github.com/yoru214/docker-php7.2.16/wiki/How-to-use-Composer "How to use Composer")
