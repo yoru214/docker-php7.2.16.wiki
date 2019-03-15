@@ -11,4 +11,6 @@ Configure
 
 - [Apache](https://github.com/yoru214/docker-php7.2.16/wiki/Apache "Configure Apache")
 
-- [MySQL](https://github.com/yoru214/docker-php7.2.16/wiki/File-Hierarchy-&-Usage "File Heirarchy & Usage")
+- [MySQL](https://github.com/yoru214/docker-php7.2.16/wiki/MySQL "Configure MySQL")
+
+  - [Disable Slave](https://github.com/yoru214/docker-php7.2.16/wiki/MySQL "Disable Slave")
